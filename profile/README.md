@@ -4,6 +4,8 @@
 
 # Type Omega
 
+**English** · [Português](README.pt-BR.md) · [中文](README.zh-CN.md)
+
 **Kardashev-scale GregTech for Minecraft 1.20.1 (Forge):**<br>
 megafactories, real industrial chemistry, space exploration, and post-MAX eras.
 
@@ -11,16 +13,14 @@ megafactories, real industrial chemistry, space exploration, and post-MAX eras.
 
 </div>
 
-> Formerly known as GregTech Infinity Ascension (GT:IA).
-
-> **Active development.** **Type 0** (`0.0 First Fire` → `0.9 Fusion`) is currently being built and playtested in a single unified mode.
+> **Active development.** **Type 0** (`0.0 First Fire` → `0.9 Fusion`) is available for testing in a single unified mode. The next milestone is a full survival run.
 
 ## What makes it different
 
 - **Extended Kardashev progression:** scale from **Type 0** (Planetary: Primitive → Steam → HV) through **Type I–IV** to **Type Ω** (post-MAX). A **Kardashev meter (`K`)** tracks your team's sustained power generation, with caps lifted by milestone megastructures (National Dispatch Center, Cosmodrome, HV Tokamak in Type 0) and spaceflight (the Moon in Type 0; Mars opens Type I).
 - **Medium pace, expert chemistry:** Monifactory-style pacing paired with full industrial chemical chains (wood distillation, lime kiln, chlor-alkali, Bayer + Hall-Héroult, Contact, Haber-Bosch, Solvay, and more) where one-step shortcuts are removed.
 - **Factory-first, zero survival/magic gates:** no hunger, mob, dungeon, or magic progression gates—just megafactories, AE2, wireless Nexus power, and space exploration.
-- **Trilingual, recipe-verified quests:** FTB Quests generated in English, Portuguese (`pt_br`), and Chinese (`zh_cn`), checked against real loaded recipes on every build so no quest is unreachable.
+- **Trilingual, recipe-verified quests:** FTB Quests generated in English, Portuguese (`pt_br`), and Chinese (`zh_cn`), checked against exported recipes. The checker reports reachability notes for chapters marked beta.
 
 ## Links
 
@@ -61,4 +61,4 @@ megafactories, real industrial chemistry, space exploration, and post-MAX eras.
 | [maven](https://github.com/Type-Omega/maven) | Maven repository for the org's mods, synced from releases |
 | [.github](https://github.com/Type-Omega/.github) | This profile, org policies, and issue/PR templates |
 
-*Archived:* [Agronomica](https://github.com/Type-Omega/Agronomica) (its crops are now integrated into TypeOmegaCore Greenhouse recipes).
+*Archived:* [Agronomica](https://github.com/Type-Omega/Agronomica).
